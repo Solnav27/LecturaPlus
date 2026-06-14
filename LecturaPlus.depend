@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1780274396 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\archivolibro.cpp
+
+1780314567 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\archivosocio.cpp
+	"ArchivoSocio.h"
+
+1780314411 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\libro.cpp
+	"Libro.h"
+	<cstring>
+
+1780274884 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\main.cpp
+	<iostream>
+
+1780314523 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\pago.cpp
+	"Pago.h"
+
+1780274325 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\prestamo.cpp
+
+1780314327 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\socio.cpp
+	"Socio.h"
+	<cstring>
+
+1780313847 source:c:\users\camilote\desktop\lecturaplus\lecturaplus\fecha.cpp
+	"Fecha.h"
+
+1780313847 c:\users\camilote\desktop\lecturaplus\lecturaplus\fecha.h
+
+1780314267 c:\users\camilote\desktop\lecturaplus\lecturaplus\socio.h
+	"Fecha.h"
+
+1780314411 c:\users\camilote\desktop\lecturaplus\lecturaplus\libro.h
+
+1780314523 c:\users\camilote\desktop\lecturaplus\lecturaplus\pago.h
+	"Fecha.h"
+
+1780314567 c:\users\camilote\desktop\lecturaplus\lecturaplus\archivosocio.h
+	"Socio.h"
+
